@@ -7,8 +7,8 @@ namespace CentroCuidoAnimal.Models
 {
     public class Usuario
     {
-        public string sNombreUsuario { get; set; }
-        public string sPassword { get; set; }
-        public string sRol { get; set; }
+        public string NombreUsuario { get; set; }
+        public string Password { get; set; }
+        public string Rol { get; set; }
     }
 }
